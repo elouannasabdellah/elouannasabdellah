@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Hi there 👋
+
+## 📊 GitHub Stats
+
+![Profile Details](https://raw.githubusercontent.com/elouannasabdellah/elouannasabdellah/main/profile-summary-card-output/radical/0-profile-details.svg)
+![Stats](https://raw.githubusercontent.com/elouannasabdellah/elouannasabdellah/main/profile-summary-card-output/radical/3-stats.svg)
+![Productive Time](https://raw.githubusercontent.com/elouannasabdellah/elouannasabdellah/main/profile-summary-card-output/radical/4-productive-time.svg)
+![Repos per Language](https://raw.githubusercontent.com/elouannasabdellah/elouannasabdellah/main/profile-summary-card-output/radical/1-repos-per-language.svg)
+![Most Commit Language](https://raw.githubusercontent.com/elouannasabdellah/elouannasabdellah/main/profile-summary-card-output/radical/2-most-commit-language.svg)
